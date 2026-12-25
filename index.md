@@ -7,7 +7,7 @@ title: Ko Ishida's website
 ---
 # Hi, I'm Ko.
  
-My name is Ko Ishida. I am a graduate student at Astronomical Institute, Tohoku University.
+My name is Ko Ishida. I am a graduate student at the Astronomical Institute, Tohoku University.
 
 
 ### News

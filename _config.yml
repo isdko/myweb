@@ -21,7 +21,7 @@
 title: Ko's Website
 email: ko.ishida@astr.tohoku.ac.jp
 description: >- # this means to ignore newlines until "baseurl:"
-  in prepairation
+  Personal website of Ko Ishida, graduate student in astronomy at Tohoku University
 domain: isdko.github.io
 baseurl: /myweb/ # the subpath of your site, e.g. /blog
 url: https://isdko.github.io # the base hostname & protocol for your site, e.g. http://example.com
@@ -35,7 +35,7 @@ plugins:
   - jekyll-feed
 
 header_pages:
-  - about.mｄ
+  - about.md
   - research.md
   - publication.md
   - links.md

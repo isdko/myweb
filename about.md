@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 ---
 
-I am Ko Ishida. Graduate student in Astronomical Institute, Tohoku Universtiy.
-I am interested galaxy formation and evolution.
+I am Ko Ishida. I am a graduate student at the Astronomical Institute, Tohoku University.
+I am interested in galaxy formation and evolution.
 
-My hobbies are taking pictures, traveling, coffee, etc.
+My hobbies are photography, traveling, and coffee.
